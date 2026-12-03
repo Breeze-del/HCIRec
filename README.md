@@ -22,7 +22,3 @@ Scoring implements the closed-form interval average, including the coincident-en
 The model uses dimension 64, batch size 1024, up to 250 epochs and patience 5. Validation Recall@20 selects checkpoints and hyperparameter settings; evaluation reports Recall and NDCG at 10 and 20. Each run writes its best parameters and configuration to a distinct directory beneath `src/saved/`. To score a checkpoint, construct the model with the same catalog, features and training split before loading its state dictionary.
 
 The supplied YAML contains one illustrative setting. To search the paper's ranges, expand its YAML lists: learning rate [0.00005, 0.0001, 0.0005, 0.001], regularization [0.0000001, 0.000001, 0.00001, 0.0001], order weight [0, 0.01, 0.1, 0.3, 0.6, 1] and neighbors per modality [5, 10, 15, 20, 25, 30]. The framework evaluates the Cartesian product. The default seed is inherited from the supplied framework.
-
-## Framework attribution
-
-The data-loading, configuration, training and evaluation scaffolding is adapted from the supplied CRANE framework. The upstream notice for that code is: “No commercial use. License reserved by authors.”
