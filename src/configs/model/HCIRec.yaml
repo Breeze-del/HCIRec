@@ -1,0 +1,17 @@
+embedding_size: 64
+n_ui_layers: 2
+epochs: 250
+stopping_step: 5
+train_batch_size: 1024
+eval_batch_size: 256
+item_chunk_size: 512
+metrics: [Recall, NDCG]
+topk: [10, 20]
+valid_metric: Recall@20
+filter_out_cod_start_users: false
+# Single-run defaults. Expand the lists to search the ranges in the README.
+learning_rate: [0.0005]
+reg_weight: [0.000001]
+order_weight: [0.3]
+knn_k: [10]
+hyper_parameters: [learning_rate, reg_weight, order_weight, knn_k]
